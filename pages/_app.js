@@ -1,0 +1,6 @@
+import '../styles/globals.css'
+import Script from 'next/script'
+export default function MyApp({ Component, pageProps }) { return (<>
+<Script src="https://telegram.org/js/telegram-web-app.js" strategy="afterInteractive"/>
+<Component {...pageProps} />
+</>)}
